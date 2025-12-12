@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Главная страница -->
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://zaim-toprated.ru/lander/mfo_1765440967/mikrozaim.png</image:loc>
+      <image:title>Рейтинг МФО России 2025</image:title>
+    </image:image>
+  </url>
+
+  <!-- Страница "Как получить" -->
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/how-to-get.html</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Страница FAQ -->
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/faq.html</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Страница "О проекте" -->
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/about.html</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Страница "Методология" -->
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/methodology.html</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Якорные ссылки на МФО в рейтинге -->
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#lime</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#srochno</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#dozarplati</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#kredisk</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#nebus</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#nadodeneg</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#finmoll</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#ecozaim</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#credit2day</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://zaim-toprated.ru/lander/mfo_1765440967/#cashtoyou</loc>
+    <lastmod>2025-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

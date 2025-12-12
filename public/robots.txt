@@ -1,0 +1,27 @@
+# robots.txt для zaim-toprated.ru
+
+# Разрешить все поисковым системам
+User-agent: *
+Allow: /
+
+# Специальные правила для Яндекса
+User-agent: Yandex
+Allow: /
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term
+
+# Специальные правила для Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Запретить индексацию служебных файлов
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /api/
+
+# Карта сайта
+Sitemap: https://zaim-toprated.ru/lander/mfo_1765440967/sitemap.xml
+
+# Дополнительные настройки для Яндекса
+Host: zaim-toprated.ru
